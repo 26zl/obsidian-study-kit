@@ -67,6 +67,6 @@ claude plugin eval . --scaffold --allow-tools Write,Edit,Bash
 
 ## The banner
 
-`.github/assets/banner.png` sits at the top of both README files and is also the repository's social preview, the picture shown when the link is shared. Its source is `banner.svg` in the same folder. After changing it, export the PNG at 1280 × 640 pixels and under 1 MB, and upload it again under Settings, General, Social preview, because GitHub does not read it from the repository. The crystal in it is the kit's own drawing: Obsidian's brand rules do not allow their logo to be edited or combined with other artwork.
+`.github/assets/banner.png` sits at the top of the README and is also the repository's social preview, the picture shown when the link is shared. Its source is `banner.svg` in the same folder. After changing it, export the PNG at 1280 × 640 pixels and under 1 MB, and upload it again under Settings, General, Social preview, because GitHub does not read it from the repository. The crystal in it is the kit's own drawing: Obsidian's brand rules do not allow their logo to be edited or combined with other artwork.
 
 By contributing you agree that your contribution is licensed under the MIT License.
